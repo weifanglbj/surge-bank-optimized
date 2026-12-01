@@ -1,0 +1,184 @@
+#!name=Bank & UnionPay DIRECT
+#!desc=已复核入口的银行及银联域名优先直连；缓解代理分流异常，非银行 App 全量兼容保证。
+
+# Version: 1.0.1 | Reviewed: 2026-12-01 | Rules: 79
+# Self-contained module; no remote rule-set dependency.
+# Replace the previous bank module with this edition.
+# Rule mode required. DIRECT does not disable MITM or bypass the Surge VPN interface.
+# Evidence and coverage limits: README.md and domains.json.
+
+[Rule]
+
+# 大型商业银行
+# 工商银行
+DOMAIN-SUFFIX,icbc.com.cn,DIRECT
+# 工商银行股份有限公司
+DOMAIN-SUFFIX,icbc-ltd.com,DIRECT
+# 建设银行
+DOMAIN-SUFFIX,ccb.com,DIRECT
+# 农业银行
+DOMAIN-SUFFIX,abchina.com,DIRECT
+# 农业银行备用入口
+DOMAIN-SUFFIX,abchina.com.cn,DIRECT
+# 中国银行
+DOMAIN-SUFFIX,boc.cn,DIRECT
+# 中国银行全球门户
+DOMAIN-SUFFIX,bankofchina.com,DIRECT
+# 中国银行全球门户备用入口
+DOMAIN-SUFFIX,bank-of-china.com,DIRECT
+# 交通银行
+DOMAIN-SUFFIX,bankcomm.com,DIRECT
+# 邮储银行
+DOMAIN-SUFFIX,psbc.com,DIRECT
+# 建设银行网银业务域
+DOMAIN-SUFFIX,ccb.com.cn,DIRECT
+
+# 全国性股份制银行
+# 招商银行
+DOMAIN-SUFFIX,cmbchina.com,DIRECT
+# 招商银行跳转入口
+DOMAIN-SUFFIX,cmbt.cn,DIRECT
+# 招商银行资源域名
+DOMAIN-SUFFIX,cmbimg.com,DIRECT
+# 兴业银行
+DOMAIN-SUFFIX,cib.com.cn,DIRECT
+# 浦发银行
+DOMAIN-SUFFIX,spdb.com.cn,DIRECT
+# 中信银行
+DOMAIN-SUFFIX,citicbank.com,DIRECT
+# 民生银行
+DOMAIN-SUFFIX,cmbc.com.cn,DIRECT
+# 光大银行
+DOMAIN-SUFFIX,cebbank.com,DIRECT
+# 华夏银行
+DOMAIN-SUFFIX,hxb.com.cn,DIRECT
+# 广发银行
+DOMAIN-SUFFIX,cgbchina.com.cn,DIRECT
+# 平安银行官网及其子域
+DOMAIN-SUFFIX,bank.pingan.com,DIRECT
+# 浙商银行
+DOMAIN-SUFFIX,czbank.com,DIRECT
+# 渤海银行
+DOMAIN-SUFFIX,cbhb.com.cn,DIRECT
+# 恒丰银行
+DOMAIN-SUFFIX,hfbank.com.cn,DIRECT
+# 平安银行移动入口
+DOMAIN,b.pingan.com,DIRECT
+# 平安银行移动跳转入口
+DOMAIN,b.pingan.com.cn,DIRECT
+# 平安银行个人网银入口
+DOMAIN-SUFFIX,bank.pingan.com.cn,DIRECT
+# 平安银行信用卡入口
+DOMAIN-SUFFIX,creditcard.pingan.com,DIRECT
+# 平安银行信用卡申请入口
+DOMAIN,c.pingan.com,DIRECT
+# 平安银行信用卡申请备用入口
+DOMAIN,c.pingan.com.cn,DIRECT
+# 平安银行业务静态入口
+DOMAIN,bank-static.pingan.com.cn,DIRECT
+# 中信银行个人与企业网银
+DOMAIN-SUFFIX,bank.ecitic.com,DIRECT
+# 中信银行信用卡及动卡空间
+DOMAIN-SUFFIX,creditcard.ecitic.com,DIRECT
+# 招商银行资源域名
+DOMAIN-SUFFIX,cmbimg.cn,DIRECT
+
+# 政策性及开发性银行
+# 国家开发银行
+DOMAIN-SUFFIX,cdb.com.cn,DIRECT
+# 中国进出口银行
+DOMAIN-SUFFIX,eximbank.gov.cn,DIRECT
+# 中国农业发展银行
+DOMAIN-SUFFIX,adbc.com.cn,DIRECT
+
+# 民营银行
+# 网商银行
+DOMAIN-SUFFIX,mybank.cn,DIRECT
+# 微众银行
+DOMAIN-SUFFIX,webank.com,DIRECT
+# 新网银行
+DOMAIN-SUFFIX,xwbank.com,DIRECT
+# 苏商银行旧入口
+DOMAIN-SUFFIX,suningbank.com,DIRECT
+# 苏商银行当前入口
+DOMAIN-SUFFIX,smb956101.com,DIRECT
+# 百信银行
+DOMAIN-SUFFIX,aibank.com,DIRECT
+# 亿联银行
+DOMAIN-SUFFIX,yillionbank.com,DIRECT
+# 上海华瑞银行
+DOMAIN-SUFFIX,shrbank.com,DIRECT
+# 湖南三湘银行
+DOMAIN-SUFFIX,csxbank.com,DIRECT
+
+# 城市商业银行及其他区域银行
+# 北京银行
+DOMAIN-SUFFIX,bankofbeijing.com.cn,DIRECT
+# 上海银行
+DOMAIN-SUFFIX,bankofshanghai.com,DIRECT
+# 江苏银行
+DOMAIN-SUFFIX,jsbchina.cn,DIRECT
+# 南京银行
+DOMAIN-SUFFIX,njcb.com.cn,DIRECT
+# 宁波银行
+DOMAIN-SUFFIX,nbcb.com.cn,DIRECT
+# 杭州银行
+DOMAIN-SUFFIX,hzbank.com.cn,DIRECT
+# 重庆银行
+DOMAIN-SUFFIX,cqcbank.com,DIRECT
+# 天津银行
+DOMAIN-SUFFIX,bankoftianjin.com,DIRECT
+# 青岛银行
+DOMAIN-SUFFIX,qdccb.com,DIRECT
+# 郑州银行
+DOMAIN-SUFFIX,zzbank.cn,DIRECT
+# 兰州银行
+DOMAIN-SUFFIX,lzbank.com,DIRECT
+# 九江银行
+DOMAIN-SUFFIX,jjccb.com,DIRECT
+# 浙江稠州商业银行
+DOMAIN-SUFFIX,czcb.com.cn,DIRECT
+# 吉林银行
+DOMAIN-SUFFIX,jlbank.com.cn,DIRECT
+# 昆仑银行
+DOMAIN-SUFFIX,klb.cn,DIRECT
+# 厦门国际银行
+DOMAIN-SUFFIX,xib.com.cn,DIRECT
+# 广州银行
+DOMAIN-SUFFIX,gzcb.com.cn,DIRECT
+
+# 农村商业银行
+# 北京农商银行
+DOMAIN-SUFFIX,bjrcb.com,DIRECT
+# 苏州农商银行：不是深圳农商银行
+DOMAIN-SUFFIX,szrcb.com,DIRECT
+# 重庆农商银行
+DOMAIN-SUFFIX,cqrcb.com,DIRECT
+# 东莞农商银行
+DOMAIN-SUFFIX,drcbank.com,DIRECT
+# 常熟农商银行
+DOMAIN-SUFFIX,csrcbank.com,DIRECT
+# 广州农商银行
+DOMAIN-SUFFIX,grcbank.com,DIRECT
+
+# 外资银行中国业务
+# 汇丰中国
+DOMAIN-SUFFIX,hsbc.com.cn,DIRECT
+# 花旗中国
+DOMAIN-SUFFIX,citibank.com.cn,DIRECT
+# 星展中国
+DOMAIN-SUFFIX,dbs.com.cn,DIRECT
+# 恒生中国
+DOMAIN-SUFFIX,hangseng.com.cn,DIRECT
+
+# 银联核心域名
+# 中国银联
+DOMAIN-SUFFIX,unionpay.com,DIRECT
+# 银联国际
+DOMAIN-SUFFIX,unionpayintl.com,DIRECT
+# 银联安全认证
+DOMAIN-SUFFIX,unionpaysecure.com,DIRECT
+# 银联支付与云闪付
+DOMAIN-SUFFIX,95516.com,DIRECT
+# 银联相关服务
+DOMAIN-SUFFIX,95516.net,DIRECT

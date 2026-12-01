@@ -1,0 +1,22 @@
+#!name=Payment DIRECT (Optional)
+#!desc=可选：支付平台及所列共享资源域名直连；也会影响其他网站引用的相关资源。
+
+# Version: 1.0.1 | Reviewed: 2026-12-01 | Rules: 5
+# Self-contained module; no remote rule-set dependency.
+# Optional add-on; can be enabled alongside the bank module. Replace only the previous payment add-on.
+# Rule mode required. DIRECT does not disable MITM or bypass the Surge VPN interface.
+# Evidence and coverage limits: README.md and domains.json.
+
+[Rule]
+
+# 第三方支付（可选）
+# 支付宝
+DOMAIN-SUFFIX,alipay.com,DIRECT
+# 支付宝生活平台
+DOMAIN-SUFFIX,alipay.cn,DIRECT
+# 蚂蚁/支付宝生态共享资源（其他网站也可能引用）
+DOMAIN-SUFFIX,alipayobjects.com,DIRECT
+# 财付通
+DOMAIN-SUFFIX,tenpay.com,DIRECT
+# 京东支付
+DOMAIN-SUFFIX,jdpay.com,DIRECT
