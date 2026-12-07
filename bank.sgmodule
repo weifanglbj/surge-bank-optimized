@@ -1,22 +1,17 @@
 #!name=Bank & UnionPay DIRECT
 #!desc=已复核入口的银行及银联域名优先直连；缓解代理分流异常，非银行 App 全量兼容保证。
 
-# Version: 1.0.2 | Reviewed: 2026-12-07 | Rules: 79
+# Version: 1.0.3 | Reviewed: 2026-12-07 | Rules: 79
 # Self-contained module; no remote rule-set dependency.
 # Replace the previous bank module with this edition.
 # Rule mode required. DIRECT does not disable MITM or bypass the Surge VPN interface.
 # Evidence and coverage limits: README.md and domains.json.
-
-# Proxy-detection mitigation. These domains are handled by the Surge VIF instead of
-# the Surge proxy engine, and resolve to real IPs instead of fake 198.18.x.x answers.
-# EFFECT: these hosts appear in the system proxy bypass list instead of being proxied,
-# and local DNS probes no longer see a 198.18.x.x fake address.
-# COST: MITM, rewrite and ad-block scripts no longer apply to these domains.
-# Delete both lines below to return to pure DIRECT routing.
-# This does not defeat utun/VPN-interface detection or certificate pinning.
-[General]
-skip-proxy = %APPEND% icbc.com.cn,*.icbc.com.cn,icbc-ltd.com,*.icbc-ltd.com,ccb.com,*.ccb.com,abchina.com,*.abchina.com,abchina.com.cn,*.abchina.com.cn,boc.cn,*.boc.cn,bankofchina.com,*.bankofchina.com,bank-of-china.com,*.bank-of-china.com,bankcomm.com,*.bankcomm.com,psbc.com,*.psbc.com,ccb.com.cn,*.ccb.com.cn,cmbchina.com,*.cmbchina.com,cmbt.cn,*.cmbt.cn,cmbimg.com,*.cmbimg.com,cib.com.cn,*.cib.com.cn,spdb.com.cn,*.spdb.com.cn,citicbank.com,*.citicbank.com,cmbc.com.cn,*.cmbc.com.cn,cebbank.com,*.cebbank.com,hxb.com.cn,*.hxb.com.cn,cgbchina.com.cn,*.cgbchina.com.cn,bank.pingan.com,*.bank.pingan.com,czbank.com,*.czbank.com,cbhb.com.cn,*.cbhb.com.cn,hfbank.com.cn,*.hfbank.com.cn,b.pingan.com,b.pingan.com.cn,bank.pingan.com.cn,*.bank.pingan.com.cn,creditcard.pingan.com,*.creditcard.pingan.com,c.pingan.com,c.pingan.com.cn,bank-static.pingan.com.cn,bank.ecitic.com,*.bank.ecitic.com,creditcard.ecitic.com,*.creditcard.ecitic.com,cmbimg.cn,*.cmbimg.cn,cdb.com.cn,*.cdb.com.cn,eximbank.gov.cn,*.eximbank.gov.cn,adbc.com.cn,*.adbc.com.cn,mybank.cn,*.mybank.cn,webank.com,*.webank.com,xwbank.com,*.xwbank.com,suningbank.com,*.suningbank.com,smb956101.com,*.smb956101.com,aibank.com,*.aibank.com,yillionbank.com,*.yillionbank.com,shrbank.com,*.shrbank.com,csxbank.com,*.csxbank.com,bankofbeijing.com.cn,*.bankofbeijing.com.cn,bankofshanghai.com,*.bankofshanghai.com,jsbchina.cn,*.jsbchina.cn,njcb.com.cn,*.njcb.com.cn,nbcb.com.cn,*.nbcb.com.cn,hzbank.com.cn,*.hzbank.com.cn,cqcbank.com,*.cqcbank.com,bankoftianjin.com,*.bankoftianjin.com,qdccb.com,*.qdccb.com,zzbank.cn,*.zzbank.cn,lzbank.com,*.lzbank.com,jjccb.com,*.jjccb.com,czcb.com.cn,*.czcb.com.cn,jlbank.com.cn,*.jlbank.com.cn,klb.cn,*.klb.cn,xib.com.cn,*.xib.com.cn,gzcb.com.cn,*.gzcb.com.cn,bjrcb.com,*.bjrcb.com,szrcb.com,*.szrcb.com,cqrcb.com,*.cqrcb.com,drcbank.com,*.drcbank.com,csrcbank.com,*.csrcbank.com,grcbank.com,*.grcbank.com,hsbc.com.cn,*.hsbc.com.cn,citibank.com.cn,*.citibank.com.cn,dbs.com.cn,*.dbs.com.cn,hangseng.com.cn,*.hangseng.com.cn,unionpay.com,*.unionpay.com,unionpayintl.com,*.unionpayintl.com,unionpaysecure.com,*.unionpaysecure.com,95516.com,*.95516.com,95516.net,*.95516.net
-always-real-ip = %APPEND% icbc.com.cn,*.icbc.com.cn,icbc-ltd.com,*.icbc-ltd.com,ccb.com,*.ccb.com,abchina.com,*.abchina.com,abchina.com.cn,*.abchina.com.cn,boc.cn,*.boc.cn,bankofchina.com,*.bankofchina.com,bank-of-china.com,*.bank-of-china.com,bankcomm.com,*.bankcomm.com,psbc.com,*.psbc.com,ccb.com.cn,*.ccb.com.cn,cmbchina.com,*.cmbchina.com,cmbt.cn,*.cmbt.cn,cmbimg.com,*.cmbimg.com,cib.com.cn,*.cib.com.cn,spdb.com.cn,*.spdb.com.cn,citicbank.com,*.citicbank.com,cmbc.com.cn,*.cmbc.com.cn,cebbank.com,*.cebbank.com,hxb.com.cn,*.hxb.com.cn,cgbchina.com.cn,*.cgbchina.com.cn,bank.pingan.com,*.bank.pingan.com,czbank.com,*.czbank.com,cbhb.com.cn,*.cbhb.com.cn,hfbank.com.cn,*.hfbank.com.cn,b.pingan.com,b.pingan.com.cn,bank.pingan.com.cn,*.bank.pingan.com.cn,creditcard.pingan.com,*.creditcard.pingan.com,c.pingan.com,c.pingan.com.cn,bank-static.pingan.com.cn,bank.ecitic.com,*.bank.ecitic.com,creditcard.ecitic.com,*.creditcard.ecitic.com,cmbimg.cn,*.cmbimg.cn,cdb.com.cn,*.cdb.com.cn,eximbank.gov.cn,*.eximbank.gov.cn,adbc.com.cn,*.adbc.com.cn,mybank.cn,*.mybank.cn,webank.com,*.webank.com,xwbank.com,*.xwbank.com,suningbank.com,*.suningbank.com,smb956101.com,*.smb956101.com,aibank.com,*.aibank.com,yillionbank.com,*.yillionbank.com,shrbank.com,*.shrbank.com,csxbank.com,*.csxbank.com,bankofbeijing.com.cn,*.bankofbeijing.com.cn,bankofshanghai.com,*.bankofshanghai.com,jsbchina.cn,*.jsbchina.cn,njcb.com.cn,*.njcb.com.cn,nbcb.com.cn,*.nbcb.com.cn,hzbank.com.cn,*.hzbank.com.cn,cqcbank.com,*.cqcbank.com,bankoftianjin.com,*.bankoftianjin.com,qdccb.com,*.qdccb.com,zzbank.cn,*.zzbank.cn,lzbank.com,*.lzbank.com,jjccb.com,*.jjccb.com,czcb.com.cn,*.czcb.com.cn,jlbank.com.cn,*.jlbank.com.cn,klb.cn,*.klb.cn,xib.com.cn,*.xib.com.cn,gzcb.com.cn,*.gzcb.com.cn,bjrcb.com,*.bjrcb.com,szrcb.com,*.szrcb.com,cqrcb.com,*.cqrcb.com,drcbank.com,*.drcbank.com,csrcbank.com,*.csrcbank.com,grcbank.com,*.grcbank.com,hsbc.com.cn,*.hsbc.com.cn,citibank.com.cn,*.citibank.com.cn,dbs.com.cn,*.dbs.com.cn,hangseng.com.cn,*.hangseng.com.cn,unionpay.com,*.unionpay.com,unionpayintl.com,*.unionpayintl.com,unionpaysecure.com,*.unionpaysecure.com,95516.com,*.95516.com,95516.net,*.95516.net
+#
+# Scope note: this module only routes the listed domains DIRECT. It does not hide the
+# Surge utun interface, so apps that detect an active VPN configuration will still warn.
+# skip-proxy / always-real-ip were tried in 1.0.2 and removed here: in Surge iOS VIF
+# mode skip-proxy only moves the request to VIF and does not defeat VPN detection,
+# while it does disable MITM and ad-block scripts for those domains.
 
 [Rule]
 
