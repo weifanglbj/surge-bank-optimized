@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-01T03:19:18.525239+00:00",
+  "endpoint": "https://services.nssurge.com/v1/config/validate",
+  "scope": "v1.0.0 rule blocks wrapped in minimal complete profiles. Not direct sgmodule import, module merge, iOS client testing or bank app connectivity.",
+  "parser": {
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "results": {
+    "bank": {
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "payment": {
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "combined": {
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "invalid_control": {
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}
