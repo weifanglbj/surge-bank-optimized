@@ -1,0 +1,27 @@
+{
+  "version": "1.0.2",
+  "review_date": "2026-12-07",
+  "upstream_rules": 126,
+  "bank_rules": 79,
+  "payment_rules": 5,
+  "retained_upstream_rules": 70,
+  "excluded_or_deferred": 56,
+  "added": [
+    "95516.net",
+    "b.pingan.com",
+    "b.pingan.com.cn",
+    "bank-static.pingan.com.cn",
+    "bank.ecitic.com",
+    "bank.pingan.com.cn",
+    "c.pingan.com",
+    "c.pingan.com.cn",
+    "creditcard.ecitic.com",
+    "creditcard.pingan.com",
+    "grcbank.com",
+    "gzcb.com.cn",
+    "hfbank.com.cn",
+    "smb956101.com"
+  ],
+  "native_surge_validated": false,
+  "device_app_tested": false
+}
