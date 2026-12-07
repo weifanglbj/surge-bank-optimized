@@ -1,0 +1,7 @@
+#!name=Bank DIRECT
+#!desc=全国银行分流：银行及银联域名走 DIRECT，解决开着 Surge 打不开银行 App 的问题
+#!author=yoki
+#!system=ios
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/weifanglbj/surge-bank/main/bank.list,DIRECT
