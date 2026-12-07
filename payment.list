@@ -1,0 +1,14 @@
+# Payment DIRECT (Optional) | 1.0.2 | 2026-12-07 | 5 rules
+# Optional RULE-SET alternative; do not install as a module.
+
+# 第三方支付（可选）
+# 支付宝
+DOMAIN-SUFFIX,alipay.com
+# 支付宝生活平台
+DOMAIN-SUFFIX,alipay.cn
+# 蚂蚁/支付宝生态共享资源（其他网站也可能引用）
+DOMAIN-SUFFIX,alipayobjects.com
+# 财付通
+DOMAIN-SUFFIX,tenpay.com
+# 京东支付
+DOMAIN-SUFFIX,jdpay.com
