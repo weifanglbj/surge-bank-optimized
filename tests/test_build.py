@@ -1,5 +1,5 @@
 """Regression tests for source mistakes and rule scope. No network or bank requests."""
-import copy,importlib.util,json,pathlib,shutil,subprocess,sys,tempfile,unittest
+import copy,importlib.util,json,pathlib,re,shutil,subprocess,sys,tempfile,unittest
 sys.dont_write_bytecode=True
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("bank_build",ROOT/"scripts/build.py")
@@ -28,28 +28,17 @@ class ReviewTests(unittest.TestCase):
         for h in ("alipay.com","api.tenpay.com","jdpay.com","zos.alipayobjects.com"):
             self.assertFalse(build.match(h,self.data["bank"]))
             self.assertTrue(build.match(h,self.data["payment"]))
-    def test_general_section_covers_every_bank_domain(self):
-        general=build.render(self.data["bank"],"1.0.2","2026-12-07","bank")[0].split("[Rule]",1)[0]
-        for key in ("skip-proxy","always-real-ip"):
-            line=[l for l in general.splitlines() if l.startswith(key+" ")]
-            self.assertEqual(len(line),1,key)
-            self.assertTrue(line[0].startswith(key+" = %APPEND% "),key)
-            listed=line[0].split("%APPEND% ",1)[1].split(",")
-            for row in self.data["bank"]:
-                self.assertIn(row["domain"],listed)
-                if row["rule_type"]=="DOMAIN-SUFFIX":
-                    self.assertIn("*."+row["domain"],listed)
-                else:
-                    self.assertNotIn("*."+row["domain"],listed)
-    def test_payment_module_has_no_general_section(self):
-        module=build.render(self.data["payment"],"1.0.2","2026-12-07","payment")[0]
-        self.assertNotIn("[General]",module)
-    def test_general_section_drift_is_detected(self):
-        files=build.outputs(self.data)
-        good=files["bank.sgmodule"]
-        tampered=good.replace("*."+self.data["bank"][0]["domain"]+",","",1)
-        self.assertNotEqual(good,tampered)
-        self.assertNotEqual(build.outputs(self.data)["bank.sgmodule"],tampered)
+    def test_modules_have_no_general_section(self):
+        for kind in ("bank","payment"):
+            module=build.render(self.data[kind],"1.0.3","2026-12-07",kind)[0]
+            self.assertNotIn("[General]",module,kind)
+            self.assertIsNone(re.search(r"^(skip-proxy|always-real-ip)\s*=",module,re.M),kind)
+    def test_rule_only_rendering(self):
+        for kind in ("bank","payment"):
+            module=build.render(self.data[kind],"1.0.3","2026-12-07",kind)[0]
+            self.assertEqual(re.findall(r"^\[([^\]]+)\]$",module,re.M),["Rule"],kind)
+            active=[x for x in module.splitlines() if x and not x.startswith(("#","["))]
+            self.assertEqual(active,[r["rule_type"]+","+r["domain"]+",DIRECT" for r in self.data[kind]],kind)
     def test_duplicate_rejected(self):
         self.invalid(lambda d:d["bank"].append(copy.deepcopy(d["bank"][0])))
     def test_empty_reference_rejected(self):
