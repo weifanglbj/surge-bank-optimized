@@ -25,13 +25,6 @@ def covers(rule,host):
     if h.endswith("."):h=h[:-1]
     d=rule["domain"]
     return h==d or (rule["rule_type"]=="DOMAIN-SUFFIX" and h.endswith("."+d))
-def detection_entries(rows):
-    """Host List entries for a set of DIRECT domains: the bare host plus a wildcard for suffix rules."""
-    entries=[]
-    for row in rows:
-        d=row["domain"];entries.append(d)
-        if row["rule_type"]=="DOMAIN-SUFFIX":entries.append("*."+d)
-    return entries
 def match(host,rows):return any(covers(row,host) for row in rows)
 def validate(data):
     need(isinstance(data,dict),"Data must be an object")
@@ -74,20 +67,14 @@ def render(rows,version,date,kind):
     lines=[f"#!name={name}",f"#!desc={desc}","",f"# Version: {version} | Reviewed: {date} | Rules: {len(rows)}",
         "# Self-contained module; no remote rule-set dependency.",replacement,
         "# Rule mode required. DIRECT does not disable MITM or bypass the Surge VPN interface.",
-        "# Evidence and coverage limits: README.md and domains.json."]
-    if bank:
-        entries=detection_entries(rows)
-        lines+=["","# Proxy-detection mitigation. These domains are handled by the Surge VIF instead of",
-            "# the Surge proxy engine, and resolve to real IPs instead of fake 198.18.x.x answers.",
-            "# EFFECT: these hosts appear in the system proxy bypass list instead of being proxied,",
-            "# and local DNS probes no longer see a 198.18.x.x fake address.",
-            "# COST: MITM, rewrite and ad-block scripts no longer apply to these domains.",
-            "# Delete both lines below to return to pure DIRECT routing.",
-            "# This does not defeat utun/VPN-interface detection or certificate pinning.",
-            "[General]",
-            "skip-proxy = %APPEND% "+",".join(entries),
-            "always-real-ip = %APPEND% "+",".join(entries)]
-    lines+=["","[Rule]"]
+        "# Evidence and coverage limits: README.md and domains.json.",
+        "#",
+        "# Scope note: this module only routes the listed domains DIRECT. It does not hide the",
+        "# Surge utun interface, so apps that detect an active VPN configuration will still warn.",
+        "# skip-proxy / always-real-ip were tried in 1.0.2 and removed here: in Surge iOS VIF",
+        "# mode skip-proxy only moves the request to VIF and does not defeat VPN detection,",
+        "# while it does disable MITM and ad-block scripts for those domains.",
+        "","[Rule]"]
     listing=[f"# {name} | {version} | {date} | {len(rows)} rules","# Optional RULE-SET alternative; do not install as a module."]
     previous=None
     for row in rows:
@@ -122,22 +109,12 @@ def outputs(data):
     result={}
     for kind in KINDS:
         module,listing=render(data[kind],data["version"],data["review_date"],kind)
-        sections=re.findall(r"^\[([^\]]+)\]$",module,re.M)
-        need(sections==(["General","Rule"] if kind=="bank" else ["Rule"]),"Unexpected module section")
-        rule_part=module.split("[Rule]",1)[1]
-        active=[x for x in rule_part.splitlines() if x and not x.startswith(("#","["))]
+        need(re.findall(r"^\[([^\]]+)\]$",module,re.M)==["Rule"],"Unexpected module section")
+        active=[x for x in module.splitlines() if x and not x.startswith(("#","["))]
         expected=[r["rule_type"]+","+r["domain"]+",DIRECT" for r in data[kind]]
         need(active==expected,"Rule rendering mismatch")
         need(not any(x in module for x in ("{{{","RULE-SET,","#!system=")),"Unexpected dependency or placeholder")
-        if kind=="bank":
-            entries=detection_entries(data["bank"])
-            general=module.split("[Rule]",1)[0]
-            need(all("skip-proxy = %APPEND% "+",".join(entries)==l
-                for l in general.splitlines() if l.startswith("skip-proxy")),"skip-proxy mismatch")
-            need(all("always-real-ip = %APPEND% "+",".join(entries)==l
-                for l in general.splitlines() if l.startswith("always-real-ip")),"always-real-ip mismatch")
-            need(len([l for l in general.splitlines() if l.startswith("skip-proxy")])==1,"skip-proxy duplicated")
-            need(len([l for l in general.splitlines() if l.startswith("always-real-ip")])==1,"always-real-ip duplicated")
+        need(not re.search(r"^(skip-proxy|always-real-ip)\s*=",module,re.M),"Removed General keys reappeared")
         result[kind+".sgmodule"]=module;result[kind+".list"]=listing
     result.update(audit_outputs(data));return result
 def manifest():
