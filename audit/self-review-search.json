@@ -1,0 +1,197 @@
+[
+  {
+    "query": "site:bank.pingan.com \"b.pingan.com\"",
+    "data": {
+      "errors": null,
+      "providers": [
+        "brave-pri"
+      ],
+      "query": "site:bank.pingan.com \"b.pingan.com\"",
+      "results": [
+        {
+          "description": "一、机构名称：<strong>平安银行股份有限公司</strong>英文名称：Ping An Bank Co.,Ltd.",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 1,
+          "source": "",
+          "title": "平安银行官方网站",
+          "url": "https://bank.pingan.com/"
+        },
+        {
+          "description": "一、机构名称：<strong>平安银行股份有限公司</strong>英文名称：Ping An Bank Co.,Ltd.",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 2,
+          "source": "",
+          "title": "企业网上银行-平安银行",
+          "url": "https://bank.pingan.com/tongye/caiwugongsi/wangyin.shtml"
+        },
+        {
+          "description": "一、机构名称：<strong>平安银行股份有限公司</strong>英文名称：Ping An Bank Co.,Ltd.",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 3,
+          "source": "",
+          "title": "银行公司业务-平安银行",
+          "url": "https://bank.pingan.com/gongsi/index.shtml"
+        }
+      ]
+    }
+  },
+  {
+    "query": "site:ecitic.com 中信银行 动卡空间",
+    "data": {
+      "errors": null,
+      "providers": [
+        "brave-pri"
+      ],
+      "query": "site:ecitic.com 中信银行 动卡空间",
+      "results": [
+        {
+          "description": "动卡空间 · 中国中信集团有限公司版权所有 京ICP证030779-2号-3 京公网安备 11010502030327号 · 中信银行股份有限公司版权所有 京ICP备16038101号-1 京公网安备 11010502050796号 · 中信银行信用卡中心营销专线 ·",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 1,
+          "source": "",
+          "title": "手机银行_动卡空间_中信银行信用卡中心官网",
+          "url": "https://creditcard.ecitic.com/dkkj/"
+        },
+        {
+          "description": "已安装【动卡空间】,请点击右上角选择&quot;在浏览器打开&quot; 立即下载 · 下载动卡空间APP · 中信银行信用卡专属移动服务 ·",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 2,
+          "source": "",
+          "title": "动卡空间APP",
+          "url": "https://creditcard.ecitic.com/iframe/download_2/index.html"
+        },
+        {
+          "description": "手机扫码，打开/下载动卡空间APP，快速查看",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 3,
+          "source": "",
+          "title": "动卡空间APP",
+          "url": "https://creditcard.ecitic.com/iframe/download/index.html#/"
+        }
+      ]
+    }
+  },
+  {
+    "query": "site:bank.pingan.com \"pingan.com.cn\" \"信用卡\"",
+    "data": {
+      "errors": null,
+      "providers": [
+        "brave-pri"
+      ],
+      "query": "site:bank.pingan.com \"pingan.com.cn\" \"信用卡\"",
+      "results": [
+        {
+          "description": "海外服务与投诉热线：+86-95511、+86-755-95511、+86-755-29595511（信用卡） · 一账通卡服务与投诉热线：95511转3（海外热线：+86-755-95511） · 贵宾服务与投诉热线：4008895511（海外热线：+86-21-38824910） · 服务投诉电子邮箱：callcenter@pingan.com.cn ·",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 1,
+          "source": "",
+          "title": "平安银行官方网站",
+          "url": "https://bank.pingan.com/"
+        },
+        {
+          "description": "海外服务与投诉热线：+86-95511、+86-755-95511、+86-755-29595511（信用卡） · 一账通卡服务与投诉热线：95511转3（海外热线：+86-755-95511） · 贵宾服务与投诉热线：4008895511（海外热线：+86-21-38824910） · 服务投诉电子邮箱：callcenter@pingan.com.cn ·",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 2,
+          "source": "",
+          "title": "国内信用证 - 平安银行",
+          "url": "http://bank.pingan.com/gongsi/rongzi/guonei/xinyongzheng.shtml"
+        },
+        {
+          "description": "海外服务与投诉热线：+...9595511（信用卡） · 一账通卡服务与投诉热线：95511转3（海外热线：+86-755-95511） · 贵宾服务与投诉热线：4008895511（海外热线：+86-21-38824910） · 服务投诉电子邮箱：callcenter@pingan.com.cn ...",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 3,
+          "source": "",
+          "title": "卡系列产品_小企业_平安银行",
+          "url": "https://bank.pingan.com/xiaoqiye/card_product.shtml"
+        }
+      ]
+    }
+  },
+  {
+    "query": "site:citicbank.com \"creditcard.ecitic.com\"",
+    "data": {
+      "errors": null,
+      "providers": [
+        "brave-pri"
+      ],
+      "query": "site:citicbank.com \"creditcard.ecitic.com\"",
+      "results": [
+        {
+          "description": "官网网址：https://<strong>creditcard.ecitic.com</strong>/ 电子邮箱：4008895558@citicbank.com · 手机银行：进入中信银行信用卡动卡空间APP，点击右上角“客服”进行咨询与投诉 · 微信公众号：进入中信银行信用卡公众号，在对话框中输入“人工”...",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 1,
+          "source": "",
+          "title": "中信银行信用卡快速申请_中信银行信用卡_中信银行信用卡办理-中信银行信用卡中心",
+          "url": "https://main.citiccardcdn.citicbank.com/"
+        },
+        {
+          "description": "中信银行股份有限公司信用卡中心2025年春季校园招聘火热报名中，详情请点击链接：<strong>https://creditcard.ecitic.com/zhaopin/</strong>。",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 2,
+          "source": "",
+          "title": "公告",
+          "url": "https://job.citicbank.com/static/gggs1_165.html"
+        },
+        {
+          "description": "* 具体服务细则请见详见中信白金信用卡网站：http://<strong>creditcard.ecitic.com</strong>/platinum/",
+          "provider": "BRAVE",
+          "publishedAt": "November 15, 2017",
+          "rank": 3,
+          "source": "",
+          "title": "常规高端权益",
+          "url": "https://www.citicbank.com/private/privatetrips/dedicatedservice/valueadd/201711/t20171115_578447.html"
+        }
+      ]
+    }
+  },
+  {
+    "query": "site:ant.design \"alipayobjects.com\"",
+    "data": {
+      "errors": null,
+      "providers": [
+        "brave-pri"
+      ],
+      "query": "site:ant.design \"alipayobjects.com\"",
+      "results": [
+        {
+          "description": "import { Image } from &#x27;antd&#x27;; import React from &#x27;react&#x27;; const App: React.FC = () =&gt; ( &lt;Image width={200} src=&quot;https://zos.<strong>alipayobjects.com</strong>/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png&quot; /&gt; ); export default App; Preview · Reload · Progressive Loading · Progressive when large image loading.",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 1,
+          "source": "",
+          "title": "Image - Ant Design",
+          "url": "https://4x.ant.design/components/image/"
+        },
+        {
+          "description": "Learning more to visit: Using Pro Components Alone · Basic Usage · Simplest of usage. import AvatarList from &#x27;ant-design-pro/lib/AvatarList&#x27;; ReactDOM.render( &lt;AvatarList size=&quot;mini&quot;&gt; &lt;AvatarList.Item tips=&quot;Jake&quot; src=&quot;https://gw.<strong>alipayobjects.com</strong>/zos/rmsportal/zOsKZmFRdUtvpqCImOVY.png&quot; /&gt; &lt;AvatarList.Item tips=&quot;Andy&quot; src=&quot;https://gw.<strong>alipayobjects.com</strong>/zos/rmsportal/sfjbOqnsXXJgNCjCzDBL.png&quot; /&gt; &lt;AvatarList.Item tips=&quot;Niko&quot; src=&quot;https://gw.<strong>alipayobjects.com</strong>/zos/rmsportal/kZzEzemZyKLKFsojXItE.png&quot; /&gt; &lt;/AvatarList&gt;, mountNode ); Max Items to Show ·",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 2,
+          "source": "",
+          "title": "AvatarList - logo Ant Design Pro",
+          "url": "https://v2-pro.ant.design/components/avatar-list/"
+        },
+        {
+          "description": "import { Upload, Icon, Modal } from &#x27;antd&#x27;; class PicturesWall extends React.Component { state = { previewVisible: false, previewImage: &#x27;&#x27;, fileList: [{ uid: -1, name: &#x27;xxx.png&#x27;, status: &#x27;done&#x27;, url: &#x27;https://zos.<strong>alipayobjects.com</strong>/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png&#x27;, }], }; handleCancel = () =&gt; this.setState({ previewVisible: false }) handlePreview = (file) =&gt; { this.setState({ previewImage: file.url || file.thumbUrl, previewVisible: true, }); } handleChange = ({ fileList }) =&gt; this.setState({ fileList }) render() { const { previewVisible, previewImage, fileList } = this.state; con",
+          "provider": "BRAVE",
+          "publishedAt": "",
+          "rank": 3,
+          "source": "",
+          "title": "Ant Design - A UI Design Language",
+          "url": "https://2x.ant.design/components/upload/"
+        }
+      ]
+    }
+  }
+]
