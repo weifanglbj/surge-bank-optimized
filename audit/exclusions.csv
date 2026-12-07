@@ -1,0 +1,57 @@
+domain,status,reason,checked_date
+bankcomm.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+bankofdalian.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+bocd.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cbhb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cdrcb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cebbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cgbchina.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+chinaunionpay.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+chinaunionpay.net,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cib.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+citicbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cmbc.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cmbchina.biz,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cmbchina.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+cscb.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+czbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+dongguanbank.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+ecitic.com,narrowed,不整域直连；收录官网明确引用的 bank.ecitic.com 与 creditcard.ecitic.com 银行业务子域。,2026-12-07
+ecitic.net,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+eg-bank.com,unverified,本轮缺少中国恒丰银行业务依据；改收 hfbank.com.cn。,2026-12-07
+eg-bank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+fjhxbank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+fudian-bank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+gdnxs.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+guilinbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+gybank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+gzbank.com.cn,replaced,改收官方入口 gzcb.com.cn；不声称旧域一定无效。,2026-12-07
+gzrcb.com,replaced,改收官方入口 grcbank.com；不声称旧域一定无效。,2026-12-07
+hnrcu.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+hrbb.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+hsbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+hxb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+icbc.com,out_of_scope,当前首页为 Insurance Corporation of British Columbia，非中国工商银行。,2026-12-07
+js96008.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+jshbank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+jzbank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+lj-bank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+nbcb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+nucc.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+pingan.com.cn,narrowed,不整域直连集团业务；仅收官网明确引用的银行业务子域，部分主机为精确匹配。,2026-12-07
+psbc.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+qlbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+sdebank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+sdrcu.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+shengjingbank.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+spdb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+srcb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+standardchartered.com.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+suzhoubank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+tzbank.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+unionpay.net,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+whrcb.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+wzbank.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+xccbank.com,unverified,当前标题为 XCCBank — 统一软件平台，未取得银行业务依据。,2026-12-07
+xmbank.cn,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
+zjrcu.com,pending_review,本轮官方业务依据不足，暂缓；首页、DNS 或 TLS 失败不等于整域或子域无效。,2026-12-07
