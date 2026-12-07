@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://www.hfbank.com.cn/",
+    "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>"
+  },
+  {
+    "url": "https://www.gzcb.com.cn/",
+    "error": "<urlopen error [Errno 97] Address family not supported by protocol>"
+  },
+  {
+    "url": "https://www.grcbank.com/",
+    "final_url": "https://www.grcbank.com/",
+    "title": "广州农村商业银行股份有限公司-首页 ",
+    "extracts": [
+      "关于我行 本行简介 发展轨迹 动态消息 本行公告 物业租金评估结果公示（朝阳路3号农商银行推广宿舍201房等66项房地产） 关于不良资产净回收现金额入账的通知 广州农商银行关于落实居民购房贷款贴息政策的公告 媒体报道 企业文化 企业愿景 企业使命 企业价值观 企业经营管理理念 行徽释义 企业文化活动 人才招聘 采购平台 采购公告 收费标准 组织架构 社会责任 联系我们 存款保险 企业宣传片 不良资产处置公告 登录 简 繁 EN 简 首页 个人业务 个人存款 传统存款 大额存单 幸福存款 美满存单 梦想存款 存款利率 个人贷款 个人房产类贷款 个人消费类贷"
+    ]
+  },
+  {
+    "url": "https://www.smb956101.com/",
+    "final_url": "https://www.smb956101.com/",
+    "title": "首页-苏商银行",
+    "extracts": [
+      " 首页-苏商银行 if( /*@cc_on!@*/ false && document.documentMode === 10) document.documentElement.className += ' ie10'; if( /*@cc_on!@*/ false && document.documentMode === 11) document.documentElement.className +"
+    ]
+  },
+  {
+    "url": "https://www.eg-bank.com/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.icbc.com/",
+    "final_url": "https://www.icbc.com/",
+    "title": "ICBC — Insurance Corporation of British Columbia",
+    "extracts": [
+      " ICBC — Insurance Corporation of British Columbia Sign in to My ICBC Auto insurance Online insurance services Renew your insurance online Prepare an insurance estimate Submit an odometer reading Download insurance documents Set up di"
+    ]
+  },
+  {
+    "url": "https://www.cmbc.com/",
+    "final_url": "https://www.cmbc.com/",
+    "title": "CMBC Home",
+    "extracts": []
+  }
+]
