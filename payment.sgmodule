@@ -1,11 +1,17 @@
 #!name=Payment DIRECT (Optional)
 #!desc=可选：支付平台及所列共享资源域名直连；也会影响其他网站引用的相关资源。
 
-# Version: 1.0.2 | Reviewed: 2026-12-07 | Rules: 5
+# Version: 1.0.3 | Reviewed: 2026-12-07 | Rules: 5
 # Self-contained module; no remote rule-set dependency.
 # Optional add-on; can be enabled alongside the bank module. Replace only the previous payment add-on.
 # Rule mode required. DIRECT does not disable MITM or bypass the Surge VPN interface.
 # Evidence and coverage limits: README.md and domains.json.
+#
+# Scope note: this module only routes the listed domains DIRECT. It does not hide the
+# Surge utun interface, so apps that detect an active VPN configuration will still warn.
+# skip-proxy / always-real-ip were tried in 1.0.2 and removed here: in Surge iOS VIF
+# mode skip-proxy only moves the request to VIF and does not defeat VPN detection,
+# while it does disable MITM and ad-block scripts for those domains.
 
 [Rule]
 
