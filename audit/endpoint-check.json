@@ -1,0 +1,762 @@
+{
+  "checked_at_utc": "2026-12-01T02:53:02.289685+00:00",
+  "note": "Reachability/title observations only; DNS and HTTP success do not prove ownership or app coverage.",
+  "results": [
+    {
+      "url": "https://www.icbc.com.cn/",
+      "status": 200,
+      "final_url": "https://www.icbc.com.cn/",
+      "title": "中国工商银行中国网站",
+      "domain": "icbc.com.cn"
+    },
+    {
+      "url": "https://www.icbc.com/",
+      "status": 200,
+      "final_url": "https://www.icbc.com/",
+      "title": "ICBC — Insurance Corporation of British Columbia",
+      "domain": "icbc.com"
+    },
+    {
+      "url": "https://www.icbc-ltd.com/",
+      "status": 200,
+      "final_url": "https://www.icbc-ltd.com/",
+      "title": "中国工商银行股份有限公司网站",
+      "domain": "icbc-ltd.com"
+    },
+    {
+      "url": "https://www.ccb.com/",
+      "status": 200,
+      "final_url": "https://www.ccb.com/",
+      "title": "",
+      "domain": "ccb.com"
+    },
+    {
+      "url": "https://www.ccb.com.cn/",
+      "error": "<urlopen error timed out>",
+      "domain": "ccb.com.cn"
+    },
+    {
+      "url": "https://www.abchina.com/",
+      "status": 200,
+      "final_url": "https://www.abchina.com/cn/",
+      "title": "中国农业银行",
+      "domain": "abchina.com"
+    },
+    {
+      "url": "https://www.abchina.com.cn/",
+      "status": 200,
+      "final_url": "http://www.abchina.com.cn/cn/",
+      "title": "中国农业银行",
+      "domain": "abchina.com.cn"
+    },
+    {
+      "url": "https://www.boc.cn/",
+      "status": 200,
+      "final_url": "https://www.boc.cn/",
+      "title": "中国银行网站_全球门户首页",
+      "domain": "boc.cn"
+    },
+    {
+      "url": "https://www.bankofchina.com/",
+      "status": 200,
+      "final_url": "https://www.bankofchina.com/",
+      "title": "中国银行网站_全球门户首页",
+      "domain": "bankofchina.com"
+    },
+    {
+      "url": "https://www.bank-of-china.com/",
+      "status": 200,
+      "final_url": "https://www.bank-of-china.com/",
+      "title": "中国银行网站_全球门户首页",
+      "domain": "bank-of-china.com"
+    },
+    {
+      "url": "https://www.bankcomm.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "bankcomm.com"
+    },
+    {
+      "url": "https://www.bankcomm.com.cn/",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "domain": "bankcomm.com.cn"
+    },
+    {
+      "url": "https://www.psbc.com/",
+      "status": 200,
+      "final_url": "https://www.psbc.com/",
+      "title": "",
+      "domain": "psbc.com"
+    },
+    {
+      "url": "https://www.psbc.com.cn/",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "domain": "psbc.com.cn"
+    },
+    {
+      "url": "https://www.cmbchina.com/",
+      "status": 200,
+      "final_url": "https://www.cmbchina.com/",
+      "title": "一网通主页 -- 招商银行官方网站",
+      "domain": "cmbchina.com"
+    },
+    {
+      "url": "https://www.cmbchina.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "cmbchina.com.cn"
+    },
+    {
+      "url": "https://www.cmbchina.biz/",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "domain": "cmbchina.biz"
+    },
+    {
+      "url": "https://www.cmbt.cn/",
+      "status": 200,
+      "final_url": "https://www.cmbchina.com/",
+      "title": "一网通主页 -- 招商银行官方网站",
+      "domain": "cmbt.cn"
+    },
+    {
+      "url": "https://www.cmbimg.com/",
+      "status": 200,
+      "final_url": "https://www.cmbchina.com/",
+      "title": "一网通主页 -- 招商银行官方网站",
+      "domain": "cmbimg.com"
+    },
+    {
+      "url": "https://www.cmbimg.cn/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cmbimg.cn'. (_ssl.c:1144)>",
+      "domain": "cmbimg.cn"
+    },
+    {
+      "url": "https://www.cib.com.cn/",
+      "status": 200,
+      "final_url": "https://www.cib.com.cn/cn/index.html",
+      "title": "兴业银行官方网站",
+      "domain": "cib.com.cn"
+    },
+    {
+      "url": "https://www.cib.com/",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "domain": "cib.com"
+    },
+    {
+      "url": "https://www.spdb.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "spdb.com.cn"
+    },
+    {
+      "url": "https://www.spdb.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.spdb.com'. (_ssl.c:1144)>",
+      "domain": "spdb.com"
+    },
+    {
+      "url": "https://www.citicbank.com/",
+      "status": 200,
+      "final_url": "https://www.citicbank.com/",
+      "title": "中信银行门户网站",
+      "domain": "citicbank.com"
+    },
+    {
+      "url": "https://www.citicbank.com.cn/",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "domain": "citicbank.com.cn"
+    },
+    {
+      "url": "https://www.ecitic.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "ecitic.com"
+    },
+    {
+      "url": "https://www.ecitic.net/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "ecitic.net"
+    },
+    {
+      "url": "https://www.cmbc.com.cn/",
+      "status": 200,
+      "final_url": "https://www.cmbc.com.cn/",
+      "title": "中国民生银行-",
+      "domain": "cmbc.com.cn"
+    },
+    {
+      "url": "https://www.cmbc.com/",
+      "status": 200,
+      "final_url": "https://www.cmbc.com/",
+      "title": "CMBC Home",
+      "domain": "cmbc.com"
+    },
+    {
+      "url": "https://www.cebbank.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "cebbank.com"
+    },
+    {
+      "url": "https://www.cebbank.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "cebbank.com.cn"
+    },
+    {
+      "url": "https://www.hxb.com.cn/",
+      "status": 200,
+      "final_url": "https://www.hxb.com.cn/",
+      "title": "",
+      "domain": "hxb.com.cn"
+    },
+    {
+      "url": "https://www.hxb.com/",
+      "status": 200,
+      "final_url": "https://www.hxb.com/",
+      "title": "",
+      "domain": "hxb.com"
+    },
+    {
+      "url": "https://www.cgbchina.com.cn/",
+      "status": 200,
+      "final_url": "https://www.cgbchina.com.cn/",
+      "title": "首页 - 广发银行",
+      "domain": "cgbchina.com.cn"
+    },
+    {
+      "url": "https://www.cgbchina.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cgbchina.com'. (_ssl.c:1144)>",
+      "domain": "cgbchina.com"
+    },
+    {
+      "url": "https://bank.pingan.com/",
+      "status": 200,
+      "final_url": "https://bank.pingan.com/",
+      "title": "平安银行官方网站",
+      "domain": "bank.pingan.com"
+    },
+    {
+      "url": "https://www.pingan.com.cn/",
+      "status": 200,
+      "final_url": "https://www.pingan.com.cn/",
+      "title": "设备租赁_商业租赁_委托租赁_平安车管家-平安国际融资租赁有限公司",
+      "domain": "pingan.com.cn"
+    },
+    {
+      "url": "https://www.czbank.com/",
+      "status": 200,
+      "final_url": "http://www.czbank.com/cn/",
+      "title": "浙商银行股份有限公司",
+      "domain": "czbank.com"
+    },
+    {
+      "url": "https://www.czbank.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "czbank.com.cn"
+    },
+    {
+      "url": "https://www.cbhb.com.cn/",
+      "status": 200,
+      "final_url": "https://www.cbhb.com.cn/",
+      "title": "渤海银行-首页",
+      "domain": "cbhb.com.cn"
+    },
+    {
+      "url": "https://www.cbhb.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1144)>",
+      "domain": "cbhb.com"
+    },
+    {
+      "url": "https://www.eg-bank.com/",
+      "status": 200,
+      "final_url": "https://www.eg-bank.com/",
+      "title": "EGBANK",
+      "domain": "eg-bank.com"
+    },
+    {
+      "url": "https://www.eg-bank.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "eg-bank.com.cn"
+    },
+    {
+      "url": "https://www.cdb.com.cn/",
+      "error": "HTTP Error 412: Precondition Failed",
+      "domain": "cdb.com.cn"
+    },
+    {
+      "url": "https://www.eximbank.gov.cn/",
+      "error": "<urlopen error [Errno 97] Address family not supported by protocol>",
+      "domain": "eximbank.gov.cn"
+    },
+    {
+      "url": "https://www.adbc.com.cn/",
+      "status": 200,
+      "final_url": "https://www.adbc.com.cn/",
+      "title": "中国农业发展银行",
+      "domain": "adbc.com.cn"
+    },
+    {
+      "url": "https://www.mybank.cn/",
+      "status": 200,
+      "final_url": "https://www.mybank.cn/",
+      "title": "网商银行 无微不至",
+      "domain": "mybank.cn"
+    },
+    {
+      "url": "https://www.webank.com/",
+      "status": 200,
+      "final_url": "https://www.webank.com/",
+      "title": "WeBank微众银行",
+      "domain": "webank.com"
+    },
+    {
+      "url": "https://www.xwbank.com/",
+      "status": 200,
+      "final_url": "https://www.xwbank.com/",
+      "title": "新网银行--好人贷,好商贷,好车贷等贷款服务与存款服务",
+      "domain": "xwbank.com"
+    },
+    {
+      "url": "https://www.suningbank.com/",
+      "status": 200,
+      "final_url": "https://www.smb956101.com/",
+      "title": "首页-苏商银行",
+      "domain": "suningbank.com"
+    },
+    {
+      "url": "https://www.aibank.com/",
+      "status": 200,
+      "final_url": "https://www.aibank.com/",
+      "title": "中信百信银行门户网站",
+      "domain": "aibank.com"
+    },
+    {
+      "url": "https://www.yillionbank.com/",
+      "status": 200,
+      "final_url": "https://www.yillionbank.com/",
+      "title": "吉林亿联银行股份有限公司",
+      "domain": "yillionbank.com"
+    },
+    {
+      "url": "https://www.shrbank.com/",
+      "status": 200,
+      "final_url": "https://www.shrbank.com/",
+      "title": "上海华瑞银行",
+      "domain": "shrbank.com"
+    },
+    {
+      "url": "https://www.bankofbeijing.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "bankofbeijing.com.cn"
+    },
+    {
+      "url": "https://www.bankofshanghai.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.bankofshanghai.com'. (_ssl.c:1144)>",
+      "domain": "bankofshanghai.com"
+    },
+    {
+      "url": "https://www.jsbchina.cn/",
+      "error": "HTTP Error 412: Precondition Failed",
+      "domain": "jsbchina.cn"
+    },
+    {
+      "url": "https://www.njcb.com.cn/",
+      "status": 200,
+      "final_url": "https://www.njcb.com.cn/",
+      "title": "南京银行",
+      "domain": "njcb.com.cn"
+    },
+    {
+      "url": "https://www.nbcb.com.cn/",
+      "status": 200,
+      "final_url": "https://www.nbcb.com.cn/",
+      "title": "宁波银行",
+      "domain": "nbcb.com.cn"
+    },
+    {
+      "url": "https://www.nbcb.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>",
+      "domain": "nbcb.com"
+    },
+    {
+      "url": "https://www.hzbank.com.cn/",
+      "status": 200,
+      "final_url": "https://www.hzbank.com.cn/",
+      "title": "杭州银行",
+      "domain": "hzbank.com.cn"
+    },
+    {
+      "url": "https://www.gzbank.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "gzbank.com.cn"
+    },
+    {
+      "url": "https://www.bocd.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "bocd.com.cn"
+    },
+    {
+      "url": "https://www.cqcbank.com/",
+      "status": 200,
+      "final_url": "https://www.cqcbank.com/",
+      "title": "重庆银行",
+      "domain": "cqcbank.com"
+    },
+    {
+      "url": "https://www.hsbank.com.cn/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1144)>",
+      "domain": "hsbank.com.cn"
+    },
+    {
+      "url": "https://www.bankoftianjin.com/",
+      "status": 200,
+      "final_url": "https://www.bankoftianjin.com/",
+      "title": "天津银行",
+      "domain": "bankoftianjin.com"
+    },
+    {
+      "url": "https://www.hrbb.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "hrbb.com.cn"
+    },
+    {
+      "url": "https://www.shengjingbank.com.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "shengjingbank.com.cn"
+    },
+    {
+      "url": "https://www.bankofdalian.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "bankofdalian.com.cn"
+    },
+    {
+      "url": "https://www.jzbank.com/",
+      "error": "<urlopen error timed out>",
+      "domain": "jzbank.com"
+    },
+    {
+      "url": "https://www.cscb.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "cscb.cn"
+    },
+    {
+      "url": "https://www.csxbank.com/",
+      "status": 200,
+      "final_url": "https://www.csxbank.com/",
+      "title": "三湘银行_做深耕行业的产业数智化银行",
+      "domain": "csxbank.com"
+    },
+    {
+      "url": "https://www.qlbank.com.cn/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1144)>",
+      "domain": "qlbank.com.cn"
+    },
+    {
+      "url": "https://www.qdccb.com/",
+      "status": 200,
+      "final_url": "https://www.qdccb.com/",
+      "title": "青岛银行官网",
+      "domain": "qdccb.com"
+    },
+    {
+      "url": "https://www.zzbank.cn/",
+      "status": 200,
+      "final_url": "https://www.zzbank.cn/",
+      "title": "郑州银行",
+      "domain": "zzbank.cn"
+    },
+    {
+      "url": "https://www.xccbank.com/",
+      "status": 200,
+      "final_url": "https://www.xccbank.com/",
+      "title": "XCCBank — 统一软件平台",
+      "domain": "xccbank.com"
+    },
+    {
+      "url": "https://www.lzbank.com/",
+      "status": 200,
+      "final_url": "https://www.lzbank.com/",
+      "title": "兰州银行综合运营门户欢迎您",
+      "domain": "lzbank.com"
+    },
+    {
+      "url": "https://www.gybank.com.cn/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1144)>",
+      "domain": "gybank.com.cn"
+    },
+    {
+      "url": "https://www.jjccb.com/",
+      "status": 200,
+      "final_url": "https://www.jjccb.com/",
+      "title": "九江银行",
+      "domain": "jjccb.com"
+    },
+    {
+      "url": "https://www.wzbank.cn/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "wzbank.cn"
+    },
+    {
+      "url": "https://www.tzbank.com/",
+      "error": "<urlopen error [Errno 97] Address family not supported by protocol>",
+      "domain": "tzbank.com"
+    },
+    {
+      "url": "https://www.czcb.com.cn/",
+      "status": 200,
+      "final_url": "https://www.czcb.com.cn/",
+      "title": "浙江稠州商业银行",
+      "domain": "czcb.com.cn"
+    },
+    {
+      "url": "https://www.jshbank.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "jshbank.com"
+    },
+    {
+      "url": "https://www.jlbank.com.cn/",
+      "status": 200,
+      "final_url": "https://www.jlbank.com.cn/",
+      "title": "吉林银行-吉林银行 咱家的银行",
+      "domain": "jlbank.com.cn"
+    },
+    {
+      "url": "https://www.klb.cn/",
+      "status": 200,
+      "final_url": "https://www.klb.cn/",
+      "title": "昆仑银行",
+      "domain": "klb.cn"
+    },
+    {
+      "url": "https://www.lj-bank.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1144)>",
+      "domain": "lj-bank.com"
+    },
+    {
+      "url": "https://www.guilinbank.com.cn/",
+      "error": "HTTP Error 412: Precondition Failed",
+      "domain": "guilinbank.com.cn"
+    },
+    {
+      "url": "https://www.fudian-bank.com/",
+      "error": "<urlopen error [Errno 97] Address family not supported by protocol>",
+      "domain": "fudian-bank.com"
+    },
+    {
+      "url": "https://www.fjhxbank.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "fjhxbank.com"
+    },
+    {
+      "url": "https://www.suzhoubank.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "suzhoubank.com"
+    },
+    {
+      "url": "https://www.dongguanbank.cn/",
+      "error": "The read operation timed out",
+      "domain": "dongguanbank.cn"
+    },
+    {
+      "url": "https://www.srcb.com/",
+      "error": "<urlopen error [Errno 97] Address family not supported by protocol>",
+      "domain": "srcb.com"
+    },
+    {
+      "url": "https://www.bjrcb.com/",
+      "status": 200,
+      "final_url": "https://www.bjrcb.com/",
+      "title": "",
+      "domain": "bjrcb.com"
+    },
+    {
+      "url": "https://www.gzrcb.com/",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>",
+      "domain": "gzrcb.com"
+    },
+    {
+      "url": "https://www.szrcb.com/",
+      "status": 200,
+      "final_url": "https://www.szrcb.com/",
+      "title": "苏州农商银行",
+      "domain": "szrcb.com"
+    },
+    {
+      "url": "https://www.cqrcb.com/",
+      "status": 200,
+      "final_url": "https://www.cqrcb.com/",
+      "title": "重庆农村商业银行",
+      "domain": "cqrcb.com"
+    },
+    {
+      "url": "https://www.cdrcb.com/",
+      "error": "<urlopen error [Errno 97] Address family not supported by protocol>",
+      "domain": "cdrcb.com"
+    },
+    {
+      "url": "https://www.whrcb.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "whrcb.com"
+    },
+    {
+      "url": "https://www.drcbank.com/",
+      "status": 200,
+      "final_url": "https://www.drcbank.com/",
+      "title": "东莞农村商业银行官网",
+      "domain": "drcbank.com"
+    },
+    {
+      "url": "https://www.sdebank.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "sdebank.com"
+    },
+    {
+      "url": "https://www.csrcbank.com/",
+      "status": 200,
+      "final_url": "https://www.csrcbank.com/",
+      "title": "常熟农商银行",
+      "domain": "csrcbank.com"
+    },
+    {
+      "url": "https://www.xmbank.cn/",
+      "error": "<urlopen error _ssl.c:1126: The handshake operation timed out>",
+      "domain": "xmbank.cn"
+    },
+    {
+      "url": "https://www.xib.com.cn/",
+      "status": 200,
+      "final_url": "https://www.xib.com.cn/",
+      "title": "厦门国际银行中文网站首页",
+      "domain": "xib.com.cn"
+    },
+    {
+      "url": "https://www.gdnxs.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "gdnxs.com"
+    },
+    {
+      "url": "https://www.zjrcu.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "zjrcu.com"
+    },
+    {
+      "url": "https://www.js96008.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "js96008.com"
+    },
+    {
+      "url": "https://www.sdrcu.com/",
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1144)>",
+      "domain": "sdrcu.com"
+    },
+    {
+      "url": "https://www.hnrcu.com/",
+      "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1144)>",
+      "domain": "hnrcu.com"
+    },
+    {
+      "url": "https://www.hsbc.com.cn/",
+      "status": 200,
+      "final_url": "https://www.hsbc.com.cn/",
+      "title": "汇丰中国官网-信用卡, 理财,投资,贷款,网上银行, 保险",
+      "domain": "hsbc.com.cn"
+    },
+    {
+      "url": "https://www.citibank.com.cn/",
+      "status": 200,
+      "final_url": "https://www.citibank.com.cn/chn/about-us",
+      "title": "Citi | Global Investment Bank and Financial Services",
+      "domain": "citibank.com.cn"
+    },
+    {
+      "url": "https://www.standardchartered.com.cn/",
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "domain": "standardchartered.com.cn"
+    },
+    {
+      "url": "https://www.dbs.com.cn/",
+      "status": 200,
+      "final_url": "https://www.dbs.com.cn/index-sc/default.page",
+      "title": "星展银行来自新加坡_深耕中国三十年_数字化银行服务_中小企业如何融资_财富管理专业服务_您的亚洲投资理财专家",
+      "domain": "dbs.com.cn"
+    },
+    {
+      "url": "https://www.hangseng.com.cn/",
+      "status": 200,
+      "final_url": "https://www.hangseng.com.cn/",
+      "title": "首页",
+      "domain": "hangseng.com.cn"
+    },
+    {
+      "url": "https://www.unionpay.com/",
+      "status": 200,
+      "final_url": "https://cn.unionpay.com/upowhtml/cn/templates/index/index.html",
+      "title": "China UnionPay | 中国银联",
+      "domain": "unionpay.com"
+    },
+    {
+      "url": "https://www.unionpay.net/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "unionpay.net"
+    },
+    {
+      "url": "https://www.unionpayintl.com/",
+      "status": 200,
+      "final_url": "https://www.unionpayintl.com/",
+      "title": "银联国际",
+      "domain": "unionpayintl.com"
+    },
+    {
+      "url": "https://www.unionpaysecure.com/",
+      "error": "The read operation timed out",
+      "domain": "unionpaysecure.com"
+    },
+    {
+      "url": "https://www.chinaunionpay.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "chinaunionpay.com"
+    },
+    {
+      "url": "https://www.chinaunionpay.net/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "chinaunionpay.net"
+    },
+    {
+      "url": "https://www.95516.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "95516.com"
+    },
+    {
+      "url": "https://www.nucc.com.cn/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "nucc.com.cn"
+    },
+    {
+      "url": "https://www.alipay.com/",
+      "status": 200,
+      "final_url": "https://www.alipay.com/",
+      "title": "支付宝",
+      "domain": "alipay.com"
+    },
+    {
+      "url": "https://www.alipay.cn/",
+      "status": 200,
+      "final_url": "https://www.alipay.cn/",
+      "title": "支付宝生活平台",
+      "domain": "alipay.cn"
+    },
+    {
+      "url": "https://www.alipayobjects.com/",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "domain": "alipayobjects.com"
+    },
+    {
+      "url": "https://www.tenpay.com/",
+      "status": 200,
+      "final_url": "https://www.tenpay.com/",
+      "title": "财付通 - 会支付 会生活",
+      "domain": "tenpay.com"
+    },
+    {
+      "url": "https://www.jdpay.com/",
+      "status": 200,
+      "final_url": "https://www.jdpay.com/home/",
+      "title": "京东支付-网银在线",
+      "domain": "jdpay.com"
+    }
+  ]
+}
